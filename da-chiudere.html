@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>eDesk mockup – Da chiudere</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="chiudere">
+<div class="app">
+<nav class="side" id="side" aria-label="Menu eDesk"></nav>
+<main>
+<div><div class="crumb">Segnalazioni › Da chiudere · ruolo: Coordinatore</div><h1>Da chiudere</h1>
+<p class="intro">Segnalazioni eseguite in attesa di verifica e chiusura. La chiusura invia la risposta al cittadino.</p></div>
+<div class="tabs" id="tabs" role="tablist"></div>
+<div class="filters"><span class="chip saved">Comune: Monza <small>(salvato)</small></span><span class="chip">Ordina: eseguite da più tempo</span><button class="chip warn" id="warn"><span>Da controllare (<span id="warn-n"></span>)</span></button></div>
+<section class="panel" aria-label="Segnalazioni da chiudere">
+<div class="bulk hidden" id="bulk"><span class="t" id="bulk-n"></span><span class="lbl">Causale</span><select aria-label="Causale"><option>Intervento eseguito</option><option>Non di competenza</option><option>Non riscontrato</option></select><span class="lbl">Risposta: testo standard della causale</span><button class="btn ok sm" id="bulk-go">Chiudi selezionate</button></div>
+<div class="scroll"><table>
+<thead><tr><th><input type="checkbox" id="all" aria-label="Seleziona tutte"></th><th>Segnalazione</th><th>Eseguita</th><th>Nota dell'operatore</th><th class="act">Azione</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+</section>
+</main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

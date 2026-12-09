@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>eDesk mockup – In carico</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="carico">
+<div class="app">
+<nav class="side" id="side" aria-label="Menu eDesk"></nav>
+<main>
+<div><div class="crumb">Segnalazioni › In carico · ruolo: Coordinatore</div><h1>In carico</h1></div>
+<div class="tabs" id="tabs" role="tablist"></div>
+<div class="filters"><span class="chip saved">Comune: Monza <small>(salvato)</small></span><span class="chip">Raggruppa: responsabile</span><button class="chip warn" id="late"><span>Solo in ritardo (<span id="late-n"></span>)</span></button></div>
+<div class="layout">
+<section class="grow stack" id="groups" aria-label="Segnalazioni in carico"></section>
+<aside class="panel aside" id="detail" aria-label="Dettaglio segnalazione"></aside>
+</div>
+</main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

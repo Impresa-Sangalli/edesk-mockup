@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>eDesk mockup – Chiuse / Annullate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="chiuse">
+<div class="app">
+<nav class="side" id="side" aria-label="Menu eDesk"></nav>
+<main>
+<div><div class="crumb">Segnalazioni › Chiuse / Annullate · archivio, sola lettura</div><h1>Chiuse / Annullate</h1></div>
+<div class="tabs" id="tabs" role="tablist"></div>
+<div class="filters">
+<label class="chip search"><span class="sub">Cerca</span><input id="q" type="text" placeholder="Codice, tipologia…"></label>
+<span class="chip saved">Comune: Monza</span><span class="chip">Periodo: 02/08/2022 – 06/08/2022</span><span class="chip">Esito: Chiuse + Annullate</span><button class="chip" id="export">Esporta Excel</button>
+</div>
+<p class="note">Di default si apre sugli ultimi 30 giorni, dal più recente: l'archivio storico non pesa sul caricamento.</p>
+<section class="panel scroll" aria-label="Archivio"><table class="archive">
+<thead><tr><th>Segnalazione</th><th>Ricevuta</th><th>Chiusa</th><th>Tempo</th><th>Esito</th><th class="act">Azione</th></tr></thead>
+<tbody id="rows"></tbody></table></section>
+</main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

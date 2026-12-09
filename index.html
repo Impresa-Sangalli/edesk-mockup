@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>eDesk mockup – Da assegnare</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="assegnare">
+<div class="app">
+<nav class="side" id="side" aria-label="Menu eDesk"></nav>
+<main>
+<div class="head"><div><div class="crumb">Segnalazioni › Da assegnare · ruolo: Call center</div><h1>Da assegnare</h1></div>
+<button class="btn primary">+ Nuova segnalazione</button></div>
+<div class="tabs" id="tabs" role="tablist"></div>
+<div class="filters">
+<label class="chip search"><span class="sub">Cerca</span><input id="q" type="text" placeholder="Codice, via, tipologia…"></label>
+<span class="chip saved">Comune: Monza <small>(salvato)</small></span>
+<span class="chip">Tipologia: tutte</span><span class="chip">Ordina: più recenti</span>
+</div>
+<div class="layout">
+<section class="panel grow" aria-label="Segnalazioni da assegnare">
+<div class="bulk hidden" id="bulk"><span class="t" id="bulk-n"></span><span class="lbl">Assegna a</span><select id="bulk-resp" aria-label="Responsabile"></select><span class="lbl">Esecuzione</span><select aria-label="Data"><option>10/12/2026</option><option>11/12/2026</option></select><button class="btn primary sm" id="bulk-go">Assegna</button></div>
+<div class="scroll"><table>
+<thead><tr><th><input type="checkbox" id="all" aria-label="Seleziona tutte"></th><th>Segnalazione</th><th>Indirizzo</th><th>Ricevuta</th><th>Inserita da</th><th class="act">Azione</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+</section>
+<aside class="panel aside" aria-label="Carico responsabili">
+<h2>Carico responsabili · domani</h2>
+<p class="note">Sostituisce la tabella a 7 giorni della finestra di assegnazione: si vede subito chi è libero.</p>
+<div id="load" class="stack"></div>
+<p class="note" style="border-top:1px solid #ECEDEF;padding-top:12px">Fase 3: responsabile suggerito per tipologia e zona.</p>
+</aside>
+</div>
+</main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
