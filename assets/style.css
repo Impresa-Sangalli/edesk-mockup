@@ -90,3 +90,7 @@ textarea{display:block;width:100%;margin-top:4px;font:inherit;font-size:14px;bor
 td.act{position:relative}
 .empty{padding:24px;text-align:center;color:var(--muted)}
 .archive td:first-child,.archive th:first-child{width:auto}
+.rolepick{display:flex;flex-direction:column;gap:4px;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#F6D5D6;margin-bottom:4px}
+.rolepick select{font:inherit;font-size:15px;text-transform:none;letter-spacing:0;font-weight:700;color:var(--ink);background:#fff;border:0;border-radius:8px;padding:8px 10px;min-height:40px}
+.roledesc{margin:0 0 14px;font-size:12px;line-height:1.4;color:#F6D5D6}
+.roledesc b{color:#fff}

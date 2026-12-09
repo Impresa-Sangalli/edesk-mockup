@@ -13,7 +13,7 @@
 <div class="app">
 <nav class="side" id="side" aria-label="Menu eDesk"></nav>
 <main>
-<div><div class="crumb">Segnalazioni › Chiuse / Annullate · archivio, sola lettura</div><h1>Chiuse / Annullate</h1></div>
+<div><div class="crumb">Segnalazioni › Chiuse / Annullate · vista: <span id="crumb-role"></span> · archivio, sola lettura</div><h1>Chiuse / Annullate</h1></div>
 <div class="tabs" id="tabs" role="tablist"></div>
 <div class="filters">
 <label class="chip search"><span class="sub">Cerca</span><input id="q" type="text" placeholder="Codice, tipologia…"></label>
@@ -21,7 +21,7 @@
 </div>
 <p class="note">Di default si apre sugli ultimi 30 giorni, dal più recente: l'archivio storico non pesa sul caricamento.</p>
 <section class="panel scroll" aria-label="Archivio"><table class="archive">
-<thead><tr><th>Segnalazione</th><th>Ricevuta</th><th>Chiusa</th><th>Tempo</th><th>Esito</th><th class="act">Azione</th></tr></thead>
+<thead><tr><th>Segnalazione</th><th class="col-coord">Coordinatore</th><th>Ricevuta</th><th>Chiusa</th><th>Tempo</th><th>Esito</th><th class="act">Azione</th></tr></thead>
 <tbody id="rows"></tbody></table></section>
 </main>
 </div>
